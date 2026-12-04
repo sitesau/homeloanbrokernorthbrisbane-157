@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1070,
+  "structure": "umbrella",
+  "slug": "homeloanbrokernorthbrisbane-157",
+  "project": "mortgage-brokers-north-brisbane-8a31a7ed1b93ce268edf59c188d4592",
+  "parent_t1_ref": "homeloanbrokernorthbrisbane-014",
+  "node_role": "buffer",
+  "money_target": "homeloanbrokernorthbrisbane.com.au",
+  "primary_kw": "mortgage brokers north brisbane",
+  "intended_url": "https://sitesau.github.io/homeloanbrokernorthbrisbane-157/",
+  "tier": "T2",
+  "writeback_nonce": "956678cce5905758",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/mortgage-brokers-north-brisbane-014/",
+      "anchor": "more on mortgage brokers north brisbane",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
